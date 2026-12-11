@@ -3,7 +3,7 @@
 > Documenting my day-by-day journey through Data Structures & Algorithms —
 > by understanding template to solving problems pattern by pattern.
 
-`Language: Java` &nbsp; `Status: In Progress` &nbsp; `Problems Solved: 33`
+`Language: Java` &nbsp; `Status: In Progress` &nbsp; `Problems Solved: 34`
 
 ---
 
@@ -73,7 +73,7 @@ Each problem file includes:
 |---|---|---|
 | Array | 4 | 27 |
 | Linked List | 2 | 7 |
-| Priority Queue | 1 | 1 |
+| Priority Queue | 1 | 2 |
 
 ## 🔗 Index
 
