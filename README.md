@@ -3,7 +3,7 @@
 > Documenting my day-by-day journey through Data Structures & Algorithms —
 > by understanding template to solving problems pattern by pattern.
 
-`Language: Java` &nbsp; `Status: In Progress` &nbsp; `Problems Solved: 35`
+`Language: Java` &nbsp; `Status: In Progress` &nbsp; `Problems Solved: 36`
 
 ---
 
@@ -58,6 +58,7 @@ linked_list/
    remove_related_sums/
 pririty_queue/
    event_simulation/
+Dynamic_programming/
 ```
 
 Each problem file includes:
