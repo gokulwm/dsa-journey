@@ -116,8 +116,6 @@ class Solution {
 
 Result: `6` ✅
 
-> **Note (no change made to the code):** `Integer.MIN_VALUE` is safe here because the array is non-empty, so `ans` is overwritten in the first iteration. Under LeetCode's limits (up to 10⁵ elements, each at most 10⁴ in magnitude) the sum stays within `int`.
-
 ---
 
 ## Comparison Table

@@ -125,7 +125,6 @@ class Solution {
 
 Result: `2` ✅
 
-> **Note (no change made to the code):** This relies on the guarantee that a majority exists. Without it, `res` is only a candidate (for `[1, 2, 3]` it returns `3`), so a second pass must count it and check `count > n / 2`. The initial value `Integer.MAX_VALUE` is never used for a non-empty array, because the first iteration overwrites it.
 
 ---
 

@@ -95,7 +95,6 @@ class Solution {
 
 Result: `24` ✅
 
-> **Note (no change made to the code):** The running products are `int`. This is safe only while every prefix and suffix product of each zero-free segment fits in 32 bits, which depends on the problem's constraints. For unrestricted input the multiplication can overflow silently.
 
 ---
 
